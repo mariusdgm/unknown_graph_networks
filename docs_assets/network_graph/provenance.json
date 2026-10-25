@@ -1,0 +1,181 @@
+{
+  "run_manifest": "D:\\Work\\repos\\RL\\unknown_graph_networks\\opinion_dynamics\\experiments\\results\\experiment_2026_09_30_final_unregularized_single_shot\\RUN_MANIFEST.json",
+  "near_optimal_definition": "Existing true_graph baseline: greedy allocation by true-graph centrality times distance to target. This heuristic has no global optimality guarantee.",
+  "scientific_config": {
+    "B_campaign": 0.3157894736842105,
+    "N": 15,
+    "broadcast_families": {
+      "asymmetric_broadcast": {
+        "hub_influence_total": 0.85,
+        "kind": "asymmetric"
+      },
+      "dual_broadcast": {
+        "hub_influence_total": 0.85,
+        "kind": "dual"
+      },
+      "split_broadcast": {
+        "hub_influence_total": 0.85,
+        "kind": "split"
+      }
+    },
+    "broadcast_opinion_jitter": 0.01,
+    "edge_weight_jitter_frac": 0.05,
+    "epsilon_schedule": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exploration_campaigns": 0,
+    "fit_batch_size": 256,
+    "fit_check_every": 200,
+    "fit_lr": 0.001,
+    "fit_mae_stop": 0.0005,
+    "fit_max_steps": 1000,
+    "fj_hub_level": 0.16,
+    "fj_leaf_level": 0.48,
+    "hk_families": {
+      "dense_weak_bridge": {
+        "bridge_weight": 3.0,
+        "hub_leaf_weight": 3.0,
+        "peer_pattern": "dense",
+        "peer_weight": 0.08
+      },
+      "paired_bridge": {
+        "bridge_weight": 3.0,
+        "hub_leaf_weight": 3.0,
+        "peer_pattern": "paired",
+        "peer_weight": 0.55
+      },
+      "ring_bridge": {
+        "bridge_weight": 3.0,
+        "hub_leaf_weight": 3.0,
+        "peer_pattern": "ring",
+        "peer_weight": 0.4
+      }
+    },
+    "hk_opinion_jitter": 0.006,
+    "identifier_kwargs": {
+      "hidden_dim": 16
+    },
+    "lambda_mix": 1.0,
+    "learning_seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_u": 0.2,
+    "nli_hub_level": 0.1,
+    "nli_leaf_level": 0.5,
+    "num_campaigns": 20,
+    "pipeline_version": "2026-09-30-final-unregularized-v1",
+    "regularization": "none",
+    "structured_environment_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "structured_fj_lambda": 0.98,
+    "structured_hk_epsilon": 0.25,
+    "structured_nli_beta": 4.0,
+    "t_campaign": 0.5,
+    "t_s": 0.1,
+    "target": 1.0,
+    "total_controlled_budget": 6.0,
+    "unstructured_dynamics": {
+      "coca": {},
+      "friedkinjohnsen": {
+        "fj_lambda": 0.98
+      },
+      "hegselmannkrause": {
+        "hk_epsilon": 0.5,
+        "hk_include_self": true
+      },
+      "laplacian": {},
+      "nonlinearinfluence": {
+        "nonlinear_beta": 4.0
+      },
+      "repulsion": {
+        "repulsion_epsilon": 0.3,
+        "repulsion_strength": 0.1
+      }
+    },
+    "unstructured_opinion_seeds": [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    "unstructured_topology_seeds": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "examples": [
+    {
+      "environment_id": "unstructured__laplacian__topo03__x00",
+      "source": "D:\\Work\\repos\\RL\\unknown_graph_networks\\opinion_dynamics\\experiments\\results\\_trial_cache\\final_unregularized_single_shot_2026_09_30\\unstructured__laplacian__topo03__x00__b70b820eb141c91e\\baselines.npz",
+      "sha256": "c37259a411663aa1c4447e85b095766133624b06b366fb32f3fabe5ffc2ca8f1",
+      "baseline_manifest": {
+        "completed_at_utc": "2026-10-01T21:06:21.237520+00:00",
+        "config_hash": "2e89e43e1d3a26ec97b04afda495fed32e1e0d2c82149e2df8774eb68b12276b",
+        "environment_id": "unstructured__laplacian__topo03__x00",
+        "git_commit": "0eca8fe",
+        "implementation_hash": "e34ab77a719bedc1316ba758070dd18673f0f5aff7fe8970e665eca01f6e296d",
+        "status": "success"
+      },
+      "final_mean": {
+        "uniform": 0.6845382864030528,
+        "true_graph": 0.7656749181400413
+      },
+      "total_budget": {
+        "uniform": 6.000000000000002,
+        "true_graph": 6.0
+      }
+    },
+    {
+      "environment_id": "structured__hegselmannkrause__ring_bridge__env00",
+      "source": "D:\\Work\\repos\\RL\\unknown_graph_networks\\opinion_dynamics\\experiments\\results\\_trial_cache\\final_unregularized_single_shot_2026_09_30\\structured__hegselmannkrause__ring_bridge__env00__86b637d1551a8434\\baselines.npz",
+      "sha256": "0f840a06a49d7f9e344d9daa0bee5fd8000d6c37f2facf0a5da5739ed01c7be9",
+      "baseline_manifest": {
+        "completed_at_utc": "2026-10-01T21:40:57.030579+00:00",
+        "config_hash": "2e89e43e1d3a26ec97b04afda495fed32e1e0d2c82149e2df8774eb68b12276b",
+        "environment_id": "structured__hegselmannkrause__ring_bridge__env00",
+        "git_commit": "0eca8fe",
+        "implementation_hash": "e34ab77a719bedc1316ba758070dd18673f0f5aff7fe8970e665eca01f6e296d",
+        "status": "success"
+      },
+      "final_mean": {
+        "uniform": 0.66722778093512,
+        "true_graph": 0.8895451059417764
+      },
+      "total_budget": {
+        "uniform": 6.000000000000002,
+        "true_graph": 6.0
+      }
+    }
+  ],
+  "checks": "Matching initial states and per-campaign budgets; valid actions; cached impulse and boundary consistency; physical timestamps."
+}
