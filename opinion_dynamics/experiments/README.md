@@ -12,6 +12,46 @@ liftoff training_opinion.py .\results\2025Nov07-015250_configs --procs-no 12
 
 ## Held-out identification accuracy (2026-12-02)
 
+**The full benchmark is now complete** (`full/4013f3c06abbff63`: 195 environments,
+1,170 model evaluations and 11,700 rollout measurements). For manuscript work,
+run **only section 8, "Independent postprocessing of the completed full
+benchmark"**, at the end of the notebook. That cell is self-contained: it does
+not execute any earlier training/evaluation cells. Do not use Run All to obtain
+the final analysis.
+
+See [IDENTIFICATION_MSE_FINAL_RESULTS.md](IDENTIFICATION_MSE_FINAL_RESULTS.md)
+for the final numerical findings, limits, table/figure links and two draft-ready
+manuscript paragraphs. Persistence is measured once per saved validation
+trajectory and paired with both regimes without creating extra independent
+baseline replicates. The evaluator, configuration and checkpoints are unchanged.
+
+```powershell
+python -m unittest opinion_dynamics.experiments.test_identification_postprocessing -v
+# Regenerate tables, figures and report from the verified numeric analysis:
+python -m opinion_dynamics.experiments.analyze_identification_mse --exports-only
+# Recompute persistence and all arithmetic from saved truth/prediction arrays:
+python -m opinion_dynamics.experiments.analyze_identification_mse
+```
+
+Both analysis commands are postprocessing only, with no simulation, model fitting
+or benchmark rerun. Numeric analysis outputs and publication exports live under
+`results/paper_analysis_2026_12_02_identification_mse/4013f3c06abbff63/`, outside
+the immutable completed-run directory. All means and Student-t intervals preserve
+the original seed-cluster hierarchy; medians/IQRs, case-wise improvement fractions,
+graph-seed transient comparisons and all nonfinite/range failures are retained.
+`SOURCE_PRESERVATION.json` records the byte-level integrity check.
+
+A later cache-only invocation of the evaluator can rewrite manifest timestamps
+and raw CSV column ordering. Section 8 accepts these rewrites only after checking
+the configuration/source fingerprint and exact equality of every trajectory field
+against the verified numeric analysis. It records this check in
+`ANALYSIS_MANIFEST.json` and retains the original byte-level inventory. Actual
+measurement or configuration changes still stop publication export with a
+specific error; regenerating publication outputs never launches the evaluator.
+
+The following instructions describe the original execution interface; the
+completed benchmark does not need to be executed again for this analysis.
+
 The notebook is the main execution interface. In **section 1, code cell 1**
 (zero-based notebook index 1), keep these intended settings and change only
 `RUN_MODE` to `"full"` when ready:
@@ -164,7 +204,8 @@ zero discrepancy and preserves old one-step/full-horizon metrics bit for bit.
 
 The prepared full configuration is saved as
 `results/experiment_2026_12_02_validation_prediction_mse/FULL_BENCHMARK_CONFIG.json`.
-No full benchmark was launched. Smoke measurements are not manuscript estimates.
+At that preparation stage no full benchmark had been launched. The completed
+full-run results now supersede smoke measurements; use the final report above.
 
 Finalization preflight found 195 environment definitions, 585 original abundant
 checkpoints and 12 reusable verified single-shot models; 573 original
@@ -174,5 +215,7 @@ exactly and produced no duplicate rows. New first/later metrics were also
 verified with a one-campaign end-to-end evaluation. Main and diagnostic LaTeX
 column/row counts were checked against generated files. Full scope is 1,170
 models and 11,700 model/trajectory measurements, using 1,950 shared truth
-trajectories. The full benchmark remains unlaunched.
+trajectories. The subsequently completed full run took about 5.77 hours; the
+earlier smoke-based cost estimate was optimistic. No rerun is needed for the
+final persistence analysis.
 
