@@ -1,0 +1,2290 @@
+{
+  "audit": {
+    "cross_notebook_seed_checks": [
+      {
+        "directed_edges": 54,
+        "family": "ring_bridge",
+        "seed": 0
+      },
+      {
+        "directed_edges": 54,
+        "family": "ring_bridge",
+        "seed": 1
+      },
+      {
+        "directed_edges": 54,
+        "family": "ring_bridge",
+        "seed": 2
+      },
+      {
+        "directed_edges": 54,
+        "family": "ring_bridge",
+        "seed": 3
+      },
+      {
+        "directed_edges": 54,
+        "family": "ring_bridge",
+        "seed": 4
+      },
+      {
+        "directed_edges": 42,
+        "family": "paired_bridge",
+        "seed": 0
+      },
+      {
+        "directed_edges": 42,
+        "family": "paired_bridge",
+        "seed": 1
+      },
+      {
+        "directed_edges": 42,
+        "family": "paired_bridge",
+        "seed": 2
+      },
+      {
+        "directed_edges": 42,
+        "family": "paired_bridge",
+        "seed": 3
+      },
+      {
+        "directed_edges": 42,
+        "family": "paired_bridge",
+        "seed": 4
+      },
+      {
+        "directed_edges": 100,
+        "family": "dense_weak_bridge",
+        "seed": 0
+      },
+      {
+        "directed_edges": 100,
+        "family": "dense_weak_bridge",
+        "seed": 1
+      },
+      {
+        "directed_edges": 100,
+        "family": "dense_weak_bridge",
+        "seed": 2
+      },
+      {
+        "directed_edges": 100,
+        "family": "dense_weak_bridge",
+        "seed": 3
+      },
+      {
+        "directed_edges": 100,
+        "family": "dense_weak_bridge",
+        "seed": 4
+      },
+      {
+        "directed_edges": 67,
+        "family": "asymmetric_broadcast",
+        "seed": 0
+      },
+      {
+        "directed_edges": 67,
+        "family": "asymmetric_broadcast",
+        "seed": 1
+      },
+      {
+        "directed_edges": 67,
+        "family": "asymmetric_broadcast",
+        "seed": 2
+      },
+      {
+        "directed_edges": 67,
+        "family": "asymmetric_broadcast",
+        "seed": 3
+      },
+      {
+        "directed_edges": 67,
+        "family": "asymmetric_broadcast",
+        "seed": 4
+      },
+      {
+        "directed_edges": 67,
+        "family": "dual_broadcast",
+        "seed": 0
+      },
+      {
+        "directed_edges": 67,
+        "family": "dual_broadcast",
+        "seed": 1
+      },
+      {
+        "directed_edges": 67,
+        "family": "dual_broadcast",
+        "seed": 2
+      },
+      {
+        "directed_edges": 67,
+        "family": "dual_broadcast",
+        "seed": 3
+      },
+      {
+        "directed_edges": 67,
+        "family": "dual_broadcast",
+        "seed": 4
+      },
+      {
+        "directed_edges": 67,
+        "family": "split_broadcast",
+        "seed": 0
+      },
+      {
+        "directed_edges": 67,
+        "family": "split_broadcast",
+        "seed": 1
+      },
+      {
+        "directed_edges": 67,
+        "family": "split_broadcast",
+        "seed": 2
+      },
+      {
+        "directed_edges": 67,
+        "family": "split_broadcast",
+        "seed": 3
+      },
+      {
+        "directed_edges": 67,
+        "family": "split_broadcast",
+        "seed": 4
+      }
+    ],
+    "saved_artifacts_available": true,
+    "saved_single_shot_matches": [
+      "structured__hegselmannkrause__ring_bridge__env00",
+      "structured__hegselmannkrause__ring_bridge__env01",
+      "structured__hegselmannkrause__ring_bridge__env02",
+      "structured__hegselmannkrause__ring_bridge__env03",
+      "structured__hegselmannkrause__ring_bridge__env04",
+      "structured__hegselmannkrause__paired_bridge__env00",
+      "structured__hegselmannkrause__paired_bridge__env01",
+      "structured__hegselmannkrause__paired_bridge__env02",
+      "structured__hegselmannkrause__paired_bridge__env03",
+      "structured__hegselmannkrause__paired_bridge__env04",
+      "structured__hegselmannkrause__dense_weak_bridge__env00",
+      "structured__hegselmannkrause__dense_weak_bridge__env01",
+      "structured__hegselmannkrause__dense_weak_bridge__env02",
+      "structured__hegselmannkrause__dense_weak_bridge__env03",
+      "structured__hegselmannkrause__dense_weak_bridge__env04",
+      "structured__friedkinjohnsen__asymmetric_broadcast__env00",
+      "structured__friedkinjohnsen__asymmetric_broadcast__env01",
+      "structured__friedkinjohnsen__asymmetric_broadcast__env02",
+      "structured__friedkinjohnsen__asymmetric_broadcast__env03",
+      "structured__friedkinjohnsen__asymmetric_broadcast__env04",
+      "structured__friedkinjohnsen__dual_broadcast__env00",
+      "structured__friedkinjohnsen__dual_broadcast__env01",
+      "structured__friedkinjohnsen__dual_broadcast__env02",
+      "structured__friedkinjohnsen__dual_broadcast__env03",
+      "structured__friedkinjohnsen__dual_broadcast__env04",
+      "structured__friedkinjohnsen__split_broadcast__env00",
+      "structured__friedkinjohnsen__split_broadcast__env01",
+      "structured__friedkinjohnsen__split_broadcast__env02",
+      "structured__friedkinjohnsen__split_broadcast__env03",
+      "structured__friedkinjohnsen__split_broadcast__env04",
+      "structured__nonlinearinfluence__asymmetric_broadcast__env00",
+      "structured__nonlinearinfluence__asymmetric_broadcast__env01",
+      "structured__nonlinearinfluence__asymmetric_broadcast__env02",
+      "structured__nonlinearinfluence__asymmetric_broadcast__env03",
+      "structured__nonlinearinfluence__asymmetric_broadcast__env04",
+      "structured__nonlinearinfluence__dual_broadcast__env00",
+      "structured__nonlinearinfluence__dual_broadcast__env01",
+      "structured__nonlinearinfluence__dual_broadcast__env02",
+      "structured__nonlinearinfluence__dual_broadcast__env03",
+      "structured__nonlinearinfluence__dual_broadcast__env04",
+      "structured__nonlinearinfluence__split_broadcast__env00",
+      "structured__nonlinearinfluence__split_broadcast__env01",
+      "structured__nonlinearinfluence__split_broadcast__env02",
+      "structured__nonlinearinfluence__split_broadcast__env03",
+      "structured__nonlinearinfluence__split_broadcast__env04"
+    ]
+  },
+  "coverage": {
+    "asymmetric_broadcast": {
+      "bundled": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            14
+          ]
+        ]
+      },
+      "caption_summarized": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      },
+      "convention": "Four bundled arrows represent broadcaster-to-every-leaf influence; width reflects per-leaf nominal strength. Weaker incoming influence at each group is dashed; stronger or equal influence is solid. All original leaves retained. Common reciprocal leaf ring is described in the caption. Common leaf-to-broadcaster feedback and mutual broadcaster coupling are omitted and disclosed in the caption.",
+      "drawn_bundles": [
+        {
+          "line_style": "solid",
+          "line_width_pt": 2.55,
+          "nominal_per_leaf_weight": 0.6375,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "solid",
+          "line_width_pt": 2.55,
+          "nominal_per_leaf_weight": 0.6375,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "dashed",
+          "line_width_pt": 1.05,
+          "nominal_per_leaf_weight": 0.2125,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 1
+        },
+        {
+          "line_style": "dashed",
+          "line_width_pt": 1.05,
+          "nominal_per_leaf_weight": 0.2125,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 1
+        }
+      ],
+      "explicit": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "omitted_disclosed": {
+        "count": 15,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      }
+    },
+    "dense_weak_bridge": {
+      "bundled": {
+        "count": 72,
+        "source_receiver_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      },
+      "caption_summarized": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "convention": "All original nodes retained; only hubs numbered. Lines show reciprocal support. Paired peer links use short under-arcs; the weaker extra pair remains dashed. Dense weak peer cliques use shaded dashed regions with an all-to-all text cue.",
+      "explicit": {
+        "count": 28,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ]
+        ]
+      },
+      "omitted_disclosed": {
+        "count": 0,
+        "source_receiver_pairs": []
+      }
+    },
+    "dual_broadcast": {
+      "bundled": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            14
+          ]
+        ]
+      },
+      "caption_summarized": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      },
+      "convention": "Four bundled arrows represent broadcaster-to-every-leaf influence; width reflects per-leaf nominal strength. Weaker incoming influence at each group is dashed; stronger or equal influence is solid. All original leaves retained. Common reciprocal leaf ring is described in the caption. Common leaf-to-broadcaster feedback and mutual broadcaster coupling are omitted and disclosed in the caption.",
+      "drawn_bundles": [
+        {
+          "line_style": "solid",
+          "line_width_pt": 1.8,
+          "nominal_per_leaf_weight": 0.425,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "solid",
+          "line_width_pt": 1.8,
+          "nominal_per_leaf_weight": 0.425,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "solid",
+          "line_width_pt": 1.8,
+          "nominal_per_leaf_weight": 0.425,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 1
+        },
+        {
+          "line_style": "solid",
+          "line_width_pt": 1.8,
+          "nominal_per_leaf_weight": 0.425,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 1
+        }
+      ],
+      "explicit": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "omitted_disclosed": {
+        "count": 15,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      }
+    },
+    "paired_bridge": {
+      "bundled": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "caption_summarized": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "convention": "All original nodes retained; only hubs numbered. Lines show reciprocal support. Paired peer links use short under-arcs; the weaker extra pair remains dashed. Dense weak peer cliques use shaded dashed regions with an all-to-all text cue.",
+      "explicit": {
+        "count": 42,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            8
+          ]
+        ]
+      },
+      "omitted_disclosed": {
+        "count": 0,
+        "source_receiver_pairs": []
+      }
+    },
+    "ring_bridge": {
+      "bundled": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "caption_summarized": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "convention": "All original nodes retained; only hubs numbered. Lines show reciprocal support. Paired peer links use short under-arcs; the weaker extra pair remains dashed. Dense weak peer cliques use shaded dashed regions with an all-to-all text cue.",
+      "explicit": {
+        "count": 54,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      },
+      "omitted_disclosed": {
+        "count": 0,
+        "source_receiver_pairs": []
+      }
+    },
+    "split_broadcast": {
+      "bundled": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            14
+          ]
+        ]
+      },
+      "caption_summarized": {
+        "count": 26,
+        "source_receiver_pairs": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      },
+      "convention": "Four bundled arrows represent broadcaster-to-every-leaf influence; width reflects per-leaf nominal strength. Weaker incoming influence at each group is dashed; stronger or equal influence is solid. All original leaves retained. Common reciprocal leaf ring is described in the caption. Common leaf-to-broadcaster feedback and mutual broadcaster coupling are omitted and disclosed in the caption.",
+      "drawn_bundles": [
+        {
+          "line_style": "solid",
+          "line_width_pt": 2.849999999999999,
+          "nominal_per_leaf_weight": 0.7224999999999999,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "dashed",
+          "line_width_pt": 0.75,
+          "nominal_per_leaf_weight": 0.1275,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 0
+        },
+        {
+          "line_style": "dashed",
+          "line_width_pt": 0.75,
+          "nominal_per_leaf_weight": 0.1275,
+          "receivers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source": 1
+        },
+        {
+          "line_style": "solid",
+          "line_width_pt": 2.849999999999999,
+          "nominal_per_leaf_weight": 0.7224999999999999,
+          "receivers": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "source": 1
+        }
+      ],
+      "explicit": {
+        "count": 0,
+        "source_receiver_pairs": []
+      },
+      "omitted_disclosed": {
+        "count": 15,
+        "source_receiver_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "direction_verification": {
+    "convention": "A[receiver, source]; arrow source -> receiver",
+    "dynamics_functions": {
+      "friedkin_johnsen_step": "def friedkin_johnsen_step(state, *, adjacency_matrix, fj_lambda, prejudice):\n    lam = np.asarray(fj_lambda, dtype=float)\n    if lam.ndim == 0:\n        lam = np.full_like(state, float(lam), dtype=float)\n    lam = np.clip(lam, 0.0, 1.0)\n    social = adjacency_matrix @ state\n    return lam * social + (1.0 - lam) * np.asarray(prejudice, dtype=float)\n",
+      "hegselmann_krause_step": "def hegselmann_krause_step(state, *, adjacency_matrix, hk_epsilon, hk_include_self=True):\n    x = np.asarray(state, dtype=float)\n    A = np.asarray(adjacency_matrix, dtype=float)\n    n = x.shape[0]\n    x_next = np.empty_like(x)\n    eps = float(hk_epsilon)\n\n    for i in range(n):\n        nbrs = np.flatnonzero(A[i] > 0)\n        if hk_include_self:\n            nbrs = np.unique(np.concatenate(([i], nbrs)))\n        if nbrs.size == 0:\n            x_next[i] = x[i]\n            continue\n\n        close = nbrs[np.abs(x[nbrs] - x[i]) <= eps]\n        if hk_include_self and i not in close:\n            close = np.unique(np.concatenate((close, [i])))\n        if close.size == 0:\n            x_next[i] = x[i]\n            continue\n\n        if i in close:\n            peer_nodes = close[close != i]\n            if peer_nodes.size == 0:\n                x_next[i] = x[i]\n                continue\n            peer_weights = A[i, peer_nodes]\n            if np.sum(peer_weights) <= 0:\n                x_next[i] = np.mean(x[close])\n            else:\n                self_weight = 1.0 if hk_include_self else 0.0\n                weights = np.concatenate(([self_weight], peer_weights))\n                values = np.concatenate(([x[i]], x[peer_nodes]))\n                x_next[i] = np.average(values, weights=weights)\n        else:\n            weights = A[i, close]\n            if np.sum(weights) <= 0:\n                x_next[i] = np.mean(x[close])\n            else:\n                x_next[i] = np.average(x[close], weights=weights)\n\n    return np.clip(x_next, 0.0, 1.0)\n",
+      "nonlinear_influence_step": "def nonlinear_influence_step(state, *, adjacency_matrix, t_s, nonlinear_beta):\n    x = np.asarray(state, dtype=float)\n    A = np.asarray(adjacency_matrix, dtype=float)\n    beta = float(nonlinear_beta)\n    diff = x[None, :] - x[:, None]\n    influence = np.tanh(beta * diff)\n    delta = (A * influence).sum(axis=1)\n    x_next = x + t_s * delta\n    return np.clip(x_next, 0.0, 1.0)\n"
+    },
+    "dynamics_sha256": "e5dd5b81e9dc8ff69606e42866573f5209c00d4e534c79657d4c3097c1def2dc",
+    "matches_final_recorded_network_graph": true,
+    "network_graph_sha256": "a8c6663bddc559f67c1fc7c1d4ec288709a617878dff64a62161c1d9bf58aaa7",
+    "probe": "A[2,0]=1 changes node 2 via node 0 in HK, FJ and nonlinear influence"
+  },
+  "layouts": "Fixed analytic coordinates, identical within each trio; no layout RNG",
+  "notebooks": [
+    {
+      "definitions": {
+        "BROADCAST_FAMILIES": {
+          "cell_zero_based": 3,
+          "line": 111
+        },
+        "BROADCAST_GROUP_A": {
+          "cell_zero_based": 12,
+          "line": 8
+        },
+        "BROADCAST_GROUP_B": {
+          "cell_zero_based": 12,
+          "line": 9
+        },
+        "BROADCAST_HUBS": {
+          "cell_zero_based": 12,
+          "line": 6
+        },
+        "BROADCAST_LEAVES": {
+          "cell_zero_based": 12,
+          "line": 7
+        },
+        "EDGE_WEIGHT_JITTER_FRAC": {
+          "cell_zero_based": 3,
+          "line": 131
+        },
+        "HK_FAMILIES": {
+          "cell_zero_based": 3,
+          "line": 90
+        },
+        "HK_HIGH_CLUSTER": {
+          "cell_zero_based": 12,
+          "line": 2
+        },
+        "HK_HIGH_HUB": {
+          "cell_zero_based": 12,
+          "line": 4
+        },
+        "HK_LOW_CLUSTER": {
+          "cell_zero_based": 12,
+          "line": 1
+        },
+        "HK_LOW_HUB": {
+          "cell_zero_based": 12,
+          "line": 3
+        },
+        "N": {
+          "cell_zero_based": 3,
+          "line": 35
+        },
+        "STRUCTURED_ENVIRONMENT_SEEDS": {
+          "cell_zero_based": 3,
+          "line": 88
+        },
+        "_add_undirected": {
+          "cell_zero_based": 7,
+          "line": 29
+        },
+        "_jitter_positive_edges": {
+          "cell_zero_based": 7,
+          "line": 12
+        },
+        "_normalize_rows": {
+          "cell_zero_based": 7,
+          "line": 1
+        },
+        "build_broadcaster_graph": {
+          "cell_zero_based": 12,
+          "line": 120
+        },
+        "build_hk_graph": {
+          "cell_zero_based": 12,
+          "line": 12
+        }
+      },
+      "path": "opinion_dynamics/experiments/experiment_2026_09_30_final_unregularized_single_shot.ipynb",
+      "sha256": "fce2f0ce2f2a6652c6213a9f2af2a7c421c5e0ed1dbb0b0b0395f495d4a171e8"
+    },
+    {
+      "definitions": {
+        "BROADCAST_FAMILIES": {
+          "cell_zero_based": 3,
+          "line": 96
+        },
+        "BROADCAST_GROUP_A": {
+          "cell_zero_based": 5,
+          "line": 85
+        },
+        "BROADCAST_GROUP_B": {
+          "cell_zero_based": 5,
+          "line": 86
+        },
+        "BROADCAST_HUBS": {
+          "cell_zero_based": 5,
+          "line": 83
+        },
+        "BROADCAST_LEAVES": {
+          "cell_zero_based": 5,
+          "line": 84
+        },
+        "EDGE_WEIGHT_JITTER_FRAC": {
+          "cell_zero_based": 3,
+          "line": 106
+        },
+        "HK_FAMILIES": {
+          "cell_zero_based": 3,
+          "line": 75
+        },
+        "HK_HIGH_CLUSTER": {
+          "cell_zero_based": 5,
+          "line": 80
+        },
+        "HK_HIGH_HUB": {
+          "cell_zero_based": 5,
+          "line": 82
+        },
+        "HK_LOW_CLUSTER": {
+          "cell_zero_based": 5,
+          "line": 79
+        },
+        "HK_LOW_HUB": {
+          "cell_zero_based": 5,
+          "line": 81
+        },
+        "N": {
+          "cell_zero_based": 3,
+          "line": 28
+        },
+        "STRUCTURED_ENVIRONMENT_SEEDS": {
+          "cell_zero_based": 3,
+          "line": 73
+        },
+        "_add_undirected": {
+          "cell_zero_based": 5,
+          "line": 21
+        },
+        "_jitter_positive_edges": {
+          "cell_zero_based": 5,
+          "line": 12
+        },
+        "_normalize_rows": {
+          "cell_zero_based": 5,
+          "line": 1
+        },
+        "build_broadcaster_graph": {
+          "cell_zero_based": 5,
+          "line": 137
+        },
+        "build_hk_graph": {
+          "cell_zero_based": 5,
+          "line": 89
+        }
+      },
+      "path": "opinion_dynamics/experiments/experiment_2026_10_04_final_abundant_25x20_fit20k.ipynb",
+      "sha256": "7ad42ce991f12f725d7dff21d0ba683e120d7e8322c857a75e971a73e25091c4"
+    }
+  ],
+  "reference_artifacts": {
+    "structured_broadcast_networks.pdf": "14a2daa21b49a5ec850d9b6448eefd8681eed0a7aa0afc61d97b05478c487d97",
+    "structured_hk_networks.pdf": "30ff850a62267c9ee17bcaad898a6c40ad27b11d8c7486095c97e5679131b427",
+    "structured_network_edges.csv": "5eb395110e54ec37992c3961aa30a17dbaae2a432f9ba8ef0b30a36a88f12a9b",
+    "structured_networks_provenance.json": "d45ddd93b1c9b9406502df01920d03a21413213979a03e1f8b6caa74d67de79f"
+  },
+  "reference_inventory_verified_edges": 397,
+  "rendering_mode": "simple",
+  "script_sha256": "8232f054dc725b7e79e9097a64ea489da46acd3632b46109c4d49af070201779",
+  "seed_verification": "Both original builders compared bit-for-bit for environment seeds 0..4",
+  "versions": {
+    "matplotlib": "3.8.2",
+    "networkx": "3.3",
+    "numpy": "1.26.4",
+    "python": "3.11.5"
+  },
+  "weights": "Unlabelled qualitative widths derived from nominal raw constructor weights",
+  "width_inches": 3.5
+}

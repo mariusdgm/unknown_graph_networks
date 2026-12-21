@@ -1,0 +1,40 @@
+% Manual insertion only. Requires \usepackage{graphicx}.
+% Paths assume compilation from the repository root; adjust for your project.
+% Both PDFs have a native width of 3.5 inches. Use figure, not figure*.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{paper/figures/structured_hk_networks.pdf}
+  \caption{Structured Hegselmann--Krause network schematics with fixed node
+  positions. Highlighted nodes 0 and 7 form the sole intercommunity bridge.
+  Thick lines denote hub--leaf and bridge pairs (nominal raw weight 3);
+  thinner lines denote weaker peer interactions. (a) Ring-bridge: leaf cycles
+  with weight 0.40. (b) Paired-bridge: peer pairs with weight 0.55 and the
+  additional pair $(14,8)$ with weight 0.275. (c) Dense-weak-bridge: dotted
+  boxes denote complete leaf subgraphs containing all 15 and 21 pairs,
+  respectively, each with weight 0.08; these edges are bundled for clarity.
+  Lines indicate reciprocal potential support. Displayed weights precede
+  independent $\pm5\%$ directed-edge jitter and row normalization, so reciprocal
+  weights need not be equal. Active HK interactions additionally require the
+  confidence bound $\epsilon=0.25$; algorithmic self-inclusion is implicit.}
+  \label{fig:structured-hk-networks}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{paper/figures/structured_broadcast_networks.pdf}
+  \caption{Structured broadcast network schematics used for Friedkin--Johnsen
+  and nonlinear-influence dynamics. Highlighted broadcasters 0 and 1 influence
+  every leaf; the three families share support and differ in weight allocation.
+  Each leaf receives total nominal broadcaster weight $h=0.85$, allocated
+  (a) 75:25, (b) 50:50, or (c) 85:15 toward its own group's broadcaster.
+  Arrows to/from A (leaves 2--7) or B (leaves 8--14) represent separate edges
+  for every member, not aggregate dynamics. Dashed arrows retain per-leaf
+  feedback to broadcaster 0 or 1; the broadcasters also influence each other.
+  The common reciprocal cycle through all 13 leaves is shown below, including
+  both cross-group links. Arrows follow influence direction: $A_{ij}$ weights
+  $j\!\to\!i$. Widths distinguish interaction strengths; labels give nominal
+  raw weights before independent $\pm5\%$ directed-edge jitter and row
+  normalization.}
+  \label{fig:structured-broadcast-networks}
+\end{figure}
